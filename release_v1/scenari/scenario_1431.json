@@ -4,21 +4,21 @@
     "repoJson": "gioco",
     "note": "Scenario prequel - Chivasso capitale contesa, 1431-1435"
   },
-  "updatedAt": "2026-08-06T12:00:00Z",
+  "updatedAt": "2026-11-30T12:00:00Z",
   "minAppVersion": 1,
 
   "scenario": {
     "id": "scenario_1431",
     "titolo": "L'Ultima Capitale",
     "sottotitolo": "Chivasso, 1431 — le ombre si allungano sul Monferrato",
-    "descrizione": "Nell'agosto del 1431 muore improvvisamente Amedeo di Savoia, principe di Piemonte ed erede al ducato. Nello stesso anno Savoia e Visconti stringono un'alleanza segreta contro il Marchesato. Chivasso, capitale dei Paleologi da oltre un secolo, si scopre sempre più sola sulla frontiera. Vivi i quattro anni che porteranno alla sua caduta.",
+    "descrizione": "Nell'agosto del 1431 muore Amedeo di Savoia, principe di Piemonte ed erede al ducato. Nello stesso anno Savoia e Visconti stringono un'alleanza segreta contro il Marchesato. Chivasso, capitale dei Paleologi da oltre un secolo, si scopre sempre più sola sulla frontiera. Vivi i quattro anni che porteranno alla sua caduta.",
     "dataInizio": "1431-01-01",
     "stagione": "inverno",
     "attivo": true,
     "immagineCopertina": "scenario_1431_cover"
   },
 
-  "_noteStoriche": "Ogni evento in eventi_1431.json ha un campo 'certezzaStorica' con tre valori possibili: 'documentata' (data e fatto confermati dalle fonti), 'plausibile' (fatto confermato, giorno esatto stimato/non reperito), 'licenza_narrativa' (dramatizzazione di gioco di un processo storico reale, non un atto isolato documentato). Serve a tenere traccia di cosa e' storia e cosa e' scrittura creativa, mano a mano che affiniamo lo scenario.",
+  "_noteStoriche": "Ogni evento in eventi_1431.json ha un campo 'certezzaStorica' con 4 valori possibili: 'documentata' (data e fatto confermati dalle fonti), 'plausibile' (fatto confermato, giorno esatto stimato/non reperito), 'licenza_narrativa' (dramatizzazione di gioco di un processo storico reale, non un atto isolato documentato), 'tradizione_storiografica'. Serve a tenere traccia di cosa e' storia e cosa e' scrittura creativa, mano a mano che affiniamo lo scenario.",
 
   "dominazioni": [
     {
@@ -28,10 +28,11 @@
       "textureStendardo": "Stendardo_Paleologi",
       "descrizione": "Marchesi del Monferrato per discendenza dai Paleologi di Bisanzio. Nel 1431 la capitale e' ancora Chivasso, sede della corte marchionale da oltre un secolo",
       "luoghiControllati": [
-        "chivasso", "casale", "moncalvo", "pontestura",
-        "alfiano", "altavilla", "balzola", "borgo_san_martino", "bozzole",
-		"calliano", "camagna", "camino", "casorzo", "castagnole",
-		"castelletto", "castelletto_scazzoso", "cella", "cereseto",
+        "acqui", "chivasso", "casale", "moncalvo", "pontestura",
+        "trino", "cocconato", "alfiano", "altavilla", "balzola",
+		"borgo_san_martino", "bozzole", "calliano", "camagna", 
+		"camino", "casorzo", "castagnole", "castelletto", 
+		"castelletto_scazzoso", "cella", "cereseto",
 		"cerrina", "cerro", "coniolo", "conzano", "cuccaro",
 		"frassinello", "frassineto", "fubine", "gabiano", "giarole",
 		"lignano", "lu", "mirabello", "mombello", "montemagno",
@@ -39,8 +40,8 @@
 		"odalengo_piccolo", "olivola", "ozzano", "penango",
 		"pessine", "pobietto", "refrancore", "roncaglia",
 		"rosignano", "sala", "sangiorgio", "sansalvatore",
-		"terruggia", "ticineto", "treville", "valmacca",
-		"vignale", "villanova"
+		"terruggia", "ticineto", "treville", "valenza",
+		"valmacca", "vignale", "villanova"
       ]
     },
     {
@@ -49,8 +50,8 @@
       "coloreStendardo": "#228B22",
       "textureStendardo": "Stendardo_Visconti",
       "descrizione": "Duchi di Milano. Nel 1431 stringono un'alleanza segreta con i Savoia contro il Marchesato; nel 1433 la Pace di Ferrara li costringe a restituire i territori occupati",
-      "luoghiControllatI": [
-	    "acqui", "bassignana", "castello_di_annone", "valenza"
+      "luoghiControllati": [
+	    "bassignana", "castello_de_non", "lucedio"
 	  ]
     },
     {
@@ -59,7 +60,7 @@
       "coloreStendardo": "#CC0000",
       "textureStendardo": "Stendardo_Savoia",
       "descrizione": "Duchi di Savoia. Nel 1431 il Duca Amedeo VIII perde l'erede Amedeo di Piemonte; il fratello Ludovico ne raccoglie il titolo. La pressione sui confini orientali del Monferrato, gia' forte nel 1431, culminera' nell'assedio e nella conquista di Chivasso nel 1435",
-      "luoghiControllatI": ["trino"]
+      "luoghiControllati": []
     }
   ],
 
@@ -164,7 +165,7 @@
       "attivo": true,
       "npcAddress": "Duca_01",
       "luogoPrincipale": "torino",
-      "descrizione": "Duca dal 1416. Nell'agosto del 1431 perde improvvisamente il primogenito ed erede Amedeo, principe di Piemonte. Il lutto segna l'inizio del suo progressivo ritiro dalla politica attiva verso Ripaglia"
+      "descrizione": "Duca dal 1416. Nell'agosto del 1431 perde il primogenito ed erede Amedeo, principe di Piemonte. Il lutto segna l'inizio del suo progressivo ritiro dalla politica attiva verso Ripaille"
     },
     {
       "id": "amedeo_di_savoia_principe_piemonte",
@@ -174,8 +175,8 @@
       "attivo": false,
       "npcAddress": null,
       "luogoPrincipale": "torino",
-      "dataMorte": "1431-08-15",
-      "descrizione": "Primogenito di Amedeo VIII, muore improvvisamente nell'agosto del 1431. La sua morte apre la successione al fratello Ludovico e segna, nel racconto, il primo presagio di instabilita' che porta alla crisi del Monferrato. Personaggio non attivo in gioco: la sua morte e' l'evento di apertura dello scenario"
+      "dataMorte": "1431-08-17",
+      "descrizione": "Primogenito di Amedeo VIII, muore nell'agosto del 1431. La sua morte apre la successione al fratello Ludovico e segna, nel racconto, il primo presagio di instabilita' che porta alla crisi del Monferrato. Personaggio non attivo in gioco: la sua morte e' l'evento di apertura dello scenario"
     },
     {
       "id": "ludovico_di_savoia",

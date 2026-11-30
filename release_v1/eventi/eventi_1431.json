@@ -4,16 +4,16 @@
     "repoJson": "gioco",
     "note": "Eventi storici e casuali - Prequel Monferrato 1431-1435"
   },
-  "updatedAt": "2026-11-11T12:00:00Z",
+  "updatedAt": "2026-11-30T12:00:00Z",
   "minAppVersion": 1,
   "_schema_sequenzaMedia": {
     "descrizione": "Campo opzionale su qualsiasi evento (storico o stagionale). Se presente, PersonaggioManager.AvanzaGiornoCoroutine mostra la sequenza di immagini tramite SequenzaMediaPlayer e attende che l'utente la chiuda prima di passare al giorno successivo. Se assente, l'evento si comporta come prima (solo bando/messaggio, nessuna pausa). Mostrata solo se mostraBando e' true.",
     "esempio": {
       "tipo": "immagini",
       "immagini": [
-        "ImgsEventi/img_evento_01",
-        "ImgsEventi/img_evento_02",
-        "ImgsEventi/img_evento_03"
+        "img_evento_01",
+        "img_evento_02",
+        "img_evento_03"
       ],
       "secondiPerImmagine": 4
     }
@@ -59,16 +59,7 @@
       "messaggio": "Con l'assenso di Venezia, Gian Giacomo Paleologo muove contro le terre dei signori di Cocconato, dei Turco e del vescovo d'Asti, alleati del Visconti. Il successo e' pero' effimero: le forze del Marchese a sinistra del Po si sbandano di fronte alla reazione nemica.",
 	  "luoghiInteressati": [],
       "luoghiInteressatiTutti": true,
-      "effetti": {
-        "malusReputazione": {
-          "fazione": "paleologi",
-          "valore": -5,
-          "luoghi": [
-            "chivasso",
-            "casale"
-          ]
-        }
-      },
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_cocconato",
       "ripetibile": false,
@@ -108,24 +99,9 @@
       "dataTrigger": "1431-05-24",
       "titolo": "Un patto segreto contro il Marchesato",
       "messaggio": "Corrono voci alla corte di Chivasso, sempre più insistenti: il Duca di Milano e il Duca di Savoia avrebbero stretto un accordo per spartirsi il Marchesato ai danni del Marchese. Nessuno osa dirlo apertamente, ma i mercanti che tornano da Milano e Torino parlano di trattative concluse e di truppe pronte a mettersi in movimento.",
-      "luoghiInteressati": [
-        "chivasso"
-      ],
-      "effetti": {
-        "cambioStatoDiplomazia": {
-          "daFazione": "savoia",
-          "versoFazione": "paleologi",
-          "nuovoStato": "tensione"
-        },
-        "malusReputazione": {
-          "fazione": "paleologi",
-          "valore": -5,
-          "luoghi": [
-            "chivasso",
-            "casale"
-          ]
-        }
-      },
+      "luoghiInteressati": [],
+	  "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_patto_segreto",
       "ripetibile": false,
@@ -179,11 +155,7 @@
       "messaggio": "Notizie da Torino: Amedeo, erede del Duca Amedeo VIII e principe di Piemonte, e' morto. Si dice che il Duca, gia' provato dal lutto per la moglie, potrebbe presto ritirarsi dal governo attivo. Il titolo di principe di Piemonte passa al fratello Ludovico.",
 	  "luoghiInteressati": [],
       "luoghiInteressatiTutti": true,
-      "effetti": {
-        "sbloccoQuest": [
-          "quest_osservare_torino"
-        ]
-      },
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_lutto_savoia",
       "ripetibile": false,
@@ -237,16 +209,7 @@
       "messaggio": "Le truppe che il Marchese aveva inviato a Sestri sono state facilmente sconfitte da Niccolo' Piccinino, capitano al servizio del Visconti. La notizia getta un'ombra cupa su Chivasso: il vento sembra ora soffiare contro il Marchesato.",
       "luoghiInteressati": [],
       "luoghiInteressatiTutti": true,
-      "effetti": {
-        "malusReputazione": {
-          "fazione": "paleologi",
-          "valore": -10,
-          "luoghi": [
-            "chivasso",
-            "casale"
-          ]
-        }
-      },
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_sestri",
       "ripetibile": false,
@@ -273,29 +236,7 @@
       "messaggio": "Il Duca di Milano ha scatenato contro il Marchesato la compagnia di Francesco Sforza. Le prime terre sulla sua strada sono quelle monferrine oltre il Tanaro; si teme che l'avanzata giunga presto fino al Po. A Chivasso si serrano le porte.",
       "luoghiInteressati": [],
       "luoghiInteressatiTutti": true,
-      "effetti": {
-        "cambioStatoDiplomazia": {
-          "daFazione": "visconti",
-          "versoFazione": "paleologi",
-          "nuovoStato": "guerra"
-        },
-        "malusReputazione": {
-          "fazione": "paleologi",
-          "valore": -10,
-          "luoghi": [
-            "chivasso",
-            "casale"
-          ]
-        },
-        "malusGuadagnoPercentuale": {
-          "archetipi": [
-            "mercante",
-            "artigiano"
-          ],
-          "percentuale": 30,
-          "durataGiorni": 60
-        }
-      },
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_invasione_sforza",
       "ripetibile": false,
@@ -320,18 +261,9 @@
       "dataTrigger": "1431-12-08",
       "titolo": "Il Marchese si rifugia a Chivasso",
       "messaggio": "Sopraffatto dall'avanzata delle truppe sforzesche, il Marchese Gian Giacomo Paleologo si e' rifugiato entro le mura di Chivasso. La citta', sede della corte marchionale, si prepara al peggio.",
-	  "luoghiInteressati": [
-        "chivasso"
-      ],
-      "effetti": {
-        "bonusReputazione": {
-          "fazione": "paleologi",
-          "valore": 5,
-          "luoghi": [
-            "chivasso"
-          ]
-        }
-      },
+	  "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_rifugio_marchese",
       "ripetibile": false,
@@ -356,23 +288,9 @@
       "dataTrigger": "1431-12-10",
       "titolo": "Casale cade in mano allo Sforza",
       "messaggio": "Due giorni dopo il rifugio del Marchese a Chivasso, giunge la notizia peggiore: Francesco Sforza ha occupato Casale. Gran parte del Monferrato e' ormai in mano ai Viscontei.",
-      "luoghiInteressati": [
-        "casale"
-      ],
-      "effetti": {
-        "cambioProprietario": {
-          "luogo": "casale",
-          "daFazione": "paleologi",
-          "aFazione": "visconti"
-        },
-        "malusReputazione": {
-          "fazione": "paleologi",
-          "valore": -15,
-          "luoghi": [
-            "chivasso"
-          ]
-        }
-      },
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bando_casale_occupata_1431",
       "ripetibile": false,
@@ -412,34 +330,9 @@
       "dataTrigger": "1431-12-20",
       "titolo": "L'alleanza si fa guerra",
       "messaggio": "A Chivasso non restano più dubbi: il Duca di Milano e il Duca di Savoia si sono accordati per spartirsi il Marchesato. L'intesa risale al 18 dicembre, e il patto sussurrato a maggio è ormai un accordo concluso. I messaggeri corrono tra Torino e Milano e, con Casale già in mano allo Sforza, nessuno sa quanto tempo resti prima della mossa sabauda.",
-	  "luoghiInteressati": [
-        "chivasso",
-        "casale"
-      ],
-      "effetti": {
-        "cambioStatoDiplomazia": {
-          "daFazione": "savoia",
-          "versoFazione": "visconti",
-          "nuovoStato": "alleanza"
-        },
-        "malusReputazione": {
-          "fazione": "paleologi",
-          "valore": -10,
-          "luoghi": [
-            "chivasso",
-            "casale",
-            "monferrato"
-          ]
-        },
-        "bonusReputazione": {
-          "fazione": "visconti",
-          "valore": 5,
-          "luoghi": [
-            "torino",
-            "milano"
-          ]
-        }
-      },
+	  "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_alleanza_formale",
       "ripetibile": false,
@@ -464,16 +357,9 @@
       "dataTrigger": "1431-12-22",
       "titolo": "Amedeo VIII dichiara guerra, ma offre una via d'uscita",
       "messaggio": "Il Duca di Savoia Amedeo VIII, rinfacciando al Marchese i suoi intrighi in Francia contro Casa Savoia, gli dichiara solennemente guerra. Ma nel contempo, come parente e amico, gli offre il suo aiuto: il Marchese rinunci a combattere, ponga le terre rimaste sotto la protezione sabauda e si rechi a Thonon a conferire con lui. A Chivasso nessuno sa se fidarsi.",
-      "luoghiInteressati": [
-        "chivasso"
-      ],
-      "effetti": {
-        "cambioStatoDiplomazia": {
-          "daFazione": "savoia",
-          "versoFazione": "paleologi",
-          "nuovoStato": "guerra"
-        }
-      },
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_dichiarazione_guerra",
       "ripetibile": false,
@@ -498,23 +384,9 @@
       "dataTrigger": "1432-01-08",
 	  "titolo": "Ottonino di Lavigny, capitano generale sabaudo a Moncalvo",
       "messaggio": "Accettata dal Marchese la protezione sabauda, Ottonino di Lavigny si e' insediato a Moncalvo come capitano generale del Monferrato per conto del Duca di Savoia. Sulle ventotto localita' del Marchesato non ancora occupate viene issata la bandiera sabauda: il Monferrato, di fatto, e' ormai sotto controllo sabaudo.",
-      "luoghiInteressati": [
-        "moncalvo"
-      ],
-      "effetti": {
-        "cambioStatoLuogo": {
-          "luogo": "moncalvo",
-          "nuovoStato": "occupato"
-        },
-        "malusReputazione": {
-          "fazione": "paleologi",
-          "valore": -10,
-          "luoghi": [
-            "chivasso",
-            "moncalvo"
-          ]
-        }
-      },
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoMoncalvo_lavigny",
       "ripetibile": false,
@@ -580,16 +452,9 @@
       "dataTrigger": "1432-02-13",
       "titolo": "Il patto di Thonon",
       "messaggio": "E' stato firmato il patto tra il Marchese e il Duca di Savoia: Amedeo VIII si impegna a restituire il Marchesato a Giangiacomo. In cambio, il territorio a sinistra del Po e a destra del Tanaro viene donato per essere infeudato al figlio primogenito, e per tutte le restanti terre il Marchese si dichiara 'aderente' perpetuo di Casa Savoia.",
-      "luoghiInteressati": [
-        "chivasso"
-      ],
-      "effetti": {
-        "cambioStatoDiplomazia": {
-          "daFazione": "savoia",
-          "versoFazione": "paleologi",
-          "nuovoStato": "protettorato"
-        }
-      },
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_patto_thonon",
       "ripetibile": false,
@@ -612,23 +477,9 @@
       "dataTrigger": "1432-02-15",
       "titolo": "Filippo Maria avanza nel Monferrato",
       "messaggio": "Le truppe di Filippo Maria Visconti minacciano i territori di Giangiacomo Paleologo. Acqui, fedele al marchese, si prepara alla guerra.",
-      "luoghiInteressati": [
-        "acqui"
-      ],
-      "effetti": {
-       "cambioStatoDiplomazia": {
-          "daFazione": "visconti",
-          "versoFazione": "paleologi",
-          "nuovoStato": "guerra"
-        },
-        "attivaBando": "bandoAcqui_guerra",
-        "spawnEsercito": {
-          "id": "armata_viscontea_acqui",
-          "luogo": "acqui",
-          "forza": 1200,
-          "comandante": "locotenente_petrolo_della_croce"
-        }
-      },
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoAcqui_guerra",
       "ripetibile": false,
@@ -680,18 +531,7 @@
       "messaggio": "Da mesi il Monferrato vive sotto l'amministrazione sabauda, ma ora il peso si fa sentire davvero: il Parlamento viene convocato solo per estorcere nuove imposte, si parla di ostaggi presi dalla popolazione nei borghi piu' riottosi. A Chivasso cresce il malcontento.",
       "luoghiInteressati": [],
       "luoghiInteressatiTutti": true,
-      "effetti": {
-        "malusGuadagnoPercentuale": {
-          "archetipi": [
-            "mercante",
-            "artigiano",
-            "contadino",
-            "contadina"
-          ],
-          "percentuale": 20,
-          "durataGiorni": 180
-        }
-      },
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_occupazione_dura",
       "ripetibile": false,
@@ -715,25 +555,9 @@
       "dataTrigger": "1433-04-26",
       "titolo": "La Pace di Ferrara",
       "messaggio": "A Ferrara viene sottoscritta una nuova pace: il Duca di Milano è costretto ad accettare la restituzione dei territori monferrini occupati negli anni passati. A Chivasso si respira, per la prima volta da tempo, un'aria di sollievo, anche se nessuno crede che Milano restituirà subito quanto preso.",
-      "luoghiInteressati": [
-        "chivasso",
-        "casale"
-      ],
-      "effetti": {
-        "cambioStatoDiplomazia": {
-          "daFazione": "visconti",
-          "versoFazione": "paleologi",
-          "nuovoStato": "tregua"
-        },  
-        "bonusReputazione": {
-          "fazione": "paleologi",
-          "valore": 10,
-          "luoghi": [
-            "chivasso",
-            "casale"
-          ]
-        }
-      },
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_pace_ferrara",
       "ripetibile": false,
@@ -757,22 +581,9 @@
       "dataTrigger": "1433-12-11",
       "titolo": "Il Marchese torna dall'esilio: approda a Casale",
       "messaggio": "Dopo mesi di peregrinazioni per le corti d'Italia e d'Europa, il Marchese Gian Giacomo Paleologo e' finalmente tornato alle sue terre. Ricevuto con onore a Milano dallo stesso Visconti, e' giunto a Casale, dove da ora stabilisce la sua residenza.",
-      "luoghiInteressati": [
-        "casale",
-        "chivasso"
-      ],
-      "effetti": {
-		"cambioProprietario": {
-          "luogo": "casale",
-          "daFazione": "visconti",
-          "aFazione": "paleologi"
-		},
-        "bonusSoldi": {
-          "luogo": "casale",
-          "importo": 15,
-          "note": "Il ritorno del Marchese porta nuova vita a Casale"
-        }
-      },
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoCasale_ritorno_marchese",
       "ripetibile": false,
@@ -796,9 +607,8 @@
       "dataTrigger": "1434-01-20",
       "titolo": "Amedeo VIII chiede il rispetto dei patti",
       "messaggio": "Il Duca di Savoia chiede formalmente il rispetto degli impegni presi a Thonon. Il Marchese cerca ogni appiglio per sottrarsi: scrive al Papa Eugenio IV, all'imperatore Sigismondo, persino al Visconti. Nessuno pare disposto a intervenire in suo favore.",
-      "luoghiInteressati": [
-        "chivasso"
-      ],
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
       "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_richiesta_amedeo",
@@ -823,34 +633,9 @@
       "dataTrigger": "1434-03-03",
       "titolo": "Casale, nuova sede del Marchese",
       "messaggio": "Con Chivasso sempre più esposta alle pretese dei Savoia, Gian Giacomo Paleologo sceglie Casale come nuova sede del Marchesato. La corte inizia a trasferirsi lungo il Po: cancellieri, consiglieri e familiari del Marchese preparano il passaggio. Chivasso resta per ora terra paleologa, ma Casale comincia a diventare il cuore politico del Monferrato.",
-      "luoghiInteressati": [
-        "casale",
-        "chivasso"
-      ],
-      "effetti": {
-        "cambioStatoDiplomazia": {
-          "daFazione": "paleologi",
-          "versoFazione": "paleologi",
-          "nuovoStato": "riorganizzazione"
-        },
-        "bonusSoldi": {
-          "luogo": "casale",
-          "importo": 15,
-          "note": "Primi benefici economici per Casale, futura sede della corte"
-        },
-        "malusGuadagnoPercentuale": {
-          "archetipi": [
-            "notaro",
-            "mercante"
-          ],
-          "percentuale": 10,
-          "durataGiorni": 30,
-          "note": "A Chivasso si avverte l'incertezza del trasferimento della corte"
-        },
-        "sbloccoQuest": [
-          "quest_corte_casale_01"
-        ]
-      },
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoCasale_capitale_1434",
       "ripetibile": false,
@@ -874,9 +659,8 @@
       "dataTrigger": "1434-11-21",
       "titolo": "Giovanni inviato a Torino",
       "messaggio": "Ormai isolato da ogni alleanza, il Marchese ha inviato il figlio Giovanni ad Avigliana e poi a Torino, con numerosa scorta, adducendo come pretesto una propria indisposizione fisica. A Chivasso si teme che sia in realta' l'inizio della fine.",
-      "luoghiInteressati": [
-        "chivasso"
-      ],
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
       "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_giovanni_torino",
@@ -927,33 +711,9 @@
       "dataTrigger": "1435-01-07",
       "titolo": "Il tranello di Torino",
 	  "messaggio": "Giovanni, figlio del Marchese, si trovava a Torino per trattative diplomatiche. Con un pretesto viene arrestato e trattenuto come ostaggio, mentre l'esercito sabaudo occupa Settimo e muove su Chivasso. Gian Giacomo, informato, ordina alla guarnigione di resistere ad ogni costo, dichiarando di non essere disposto a cedere la città nemmeno per salvare il figlio.",
-      "luoghiInteressati": [
-        "chivasso",
-        "torino",
-        "settimo"
-      ],
-      "effetti": {
-        "cambioStatoLuogo": {
-          "luogo": "chivasso",
-          "nuovoStato": "assediato"
-        },
-        "malusReputazione": {
-          "fazione": "paleologi",
-          "valore": -10,
-          "luoghi": [
-            "chivasso"
-          ]
-        },
-        "malusGuadagnoPercentuale": {
-          "archetipi": [
-            "mercante",
-            "artigiano"
-          ],
-          "percentuale": 60,
-          "durataGiorni": 18
-        },
-        "sbloccoAzione": "arruolamento_milizia"
-      },
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_ostaggio",
       "ripetibile": false,
@@ -977,9 +737,8 @@
       "dataTrigger": "1435-01-21",
       "titolo": "Il Marchese si reca a Torino",
       "messaggio": "Con la citta' ormai stremata dall'assedio, il Marchese si e' recato personalmente a Torino per trattare la fine delle ostilita'. A Chivasso, sulle mura, si attende con il fiato sospeso.",
-      "luoghiInteressati": [
-        "chivasso"
-      ],
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
       "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_marchese_torino",
@@ -1004,34 +763,9 @@
       "dataTrigger": "1435-01-24",
       "titolo": "Chivasso passa ai Savoia",
       "messaggio": "A Torino, con il figlio ancora ostaggio, Giangiacomo Paleologo sottoscrive gli impegni imposti dai Savoia. Chivasso, antica sede della corte marchionale, è ceduta al Ducato sabaudo. Casale, già scelta come nuova capitale l'anno prima, raccoglie definitivamente l'eredità politica e amministrativa del Monferrato paleologo.",
-      "luoghiInteressati": [
-        "chivasso",
-        "casale",
-        "torino"
-      ],
-      "effetti": {
-        "cambioProprietario": {
-          "luogo": "chivasso",
-          "daFazione": "paleologi",
-          "aFazione": "savoia"
-        },
-        "disattivaBando": "bandoChivasso_paleologo",
-        "attivaBando": "bandoChivasso_sabaudo",
-        "malusReputazione": {
-          "fazione": "paleologi",
-          "valore": -15,
-          "luoghi": [
-            "casale",
-            "moncalvo",
-            "pontestura"
-          ]
-        },
-        "bonusSoldi": {
-          "luogo": "casale",
-          "importo": 15,
-          "note": "Casale, ora unica capitale, attira nuove opportunita' nonostante il lutto per Chivasso"
-        }
-      },
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
       "bandoId": "bandoChivasso_sabaudo",
       "ripetibile": false,
@@ -1082,28 +816,10 @@
       "messaggio": "Una febbre misteriosa colpisce alcuni abitanti del borgo. Le levatrici sono al lavoro, la paura si diffonde tra la gente.",
       "luoghiInteressati": [],
       "luoghiInteressatiTutti": true,
+      "effetti": {},
       "luoghiCasuali": 1,
-      "effetti": {
-        "malusGuadagnoPercentuale": {
-          "archetipi": [
-            "mercante",
-            "artigiano",
-            "tessitrice",
-            "ostessa"
-          ],
-          "percentuale": 30,
-          "durataGiorni": 7
-        },
-        "bonusGuadagnoPercentuale": {
-          "archetipi": [
-            "levatrice"
-          ],
-          "percentuale": 80,
-          "durataGiorni": 7
-        }
-      },
       "mostraBando": true,
-      "bandoId": "pestilenza_bando",
+      "bandoId": null,
       "ripetibile": true
     },
     {
@@ -1117,17 +833,8 @@
       "messaggio": "Una carovana di mercanti si ferma nel borgo per la notte. Le osterie si riempiono, il mercato si anima di merci rare.",
       "luoghiInteressati": [],
       "luoghiInteressatiTutti": true,
+      "effetti": {},
       "luoghiCasuali": 1,
-      "effetti": {
-        "bonusGuadagnoPercentuale": {
-          "archetipi": [
-            "ostessa",
-            "mercante"
-          ],
-          "percentuale": 40,
-          "durataGiorni": 1
-        }
-      },
       "mostraBando": true,
       "bandoId": null,
       "ripetibile": true
@@ -1144,22 +851,9 @@
       "messaggio": "Quest'anno la terra ha dato frutti oltre ogni aspettativa. I granai si riempiono, i contadini sorridono.",
       "luoghiInteressati": [],
       "luoghiInteressatiTutti": true,
-      "effetti": {
-        "bonusGuadagnoPercentuale": {
-          "archetipi": [
-            "contadino",
-            "contadina"
-          ],
-          "percentuale": 60,
-          "durataGiorni": 3
-        },
-        "bonusSoldiTutti": {
-          "importo": 5,
-          "note": "Tutti i residenti beneficiano dell'abbondanza"
-        }
-      },
+      "effetti": {},
       "mostraBando": true,
-      "bandoId": "raccolto_bando",
+      "bandoId": null,
       "ripetibile": true
     },
     {
@@ -1172,18 +866,7 @@
       "messaggio": "Il sole scalda le campagne del Monferrato. I contadini lavorano dall'alba al tramonto. Il raccolto si annuncia abbondante.",
       "luoghiInteressati": [],
       "luoghiInteressatiTutti": true,
-      "effetti": {
-        "cambioStendardo": null,
-        "cambioTerreno": null,
-        "_nota_cambioTerreno": "Gestito da TerrenoStagionaleManager tramite scenario.stagioni.fasiTerreno",
-        "bonusGuadagnoPercentuale": {
-          "archetipi": [
-            "contadino",
-            "contadina"
-          ],
-          "percentuale": 30
-        }
-      },
+      "effetti": {},
       "mostraBando": true,
       "bandoId": null,
       "ripetibile": false,
@@ -1199,18 +882,7 @@
       "messaggio": "Le foglie ingialliscono sulle colline del Monferrato. È tempo di raccolto, di vendemmia e di fare provviste per l'inverno che verrà.",
       "luoghiInteressati": [],
       "luoghiInteressatiTutti": true,
-      "effetti": {
-        "cambioStendardo": null,
-        "cambioTerreno": null,
-        "_nota_cambioTerreno": "Gestito da TerrenoStagionaleManager tramite scenario.stagioni.fasiTerreno",
-        "bonusGuadagnoPercentuale": {
-          "archetipi": [
-            "contadino",
-            "contadina"
-          ],
-          "percentuale": 40
-        }
-      },
+      "effetti": {},
       "mostraBando": true,
       "bandoId": null,
       "ripetibile": false,
@@ -1226,23 +898,7 @@
       "messaggio": "Le prime nevi imbiancano le colline. I mercati si riducono, le strade sono difficili.",
       "luoghiInteressati": [],
       "luoghiInteressatiTutti": true,
-      "effetti": {
-        "cambioStendardo": null,
-        "cambioTerreno": null,
-        "_nota_cambioTerreno": "Gestito da TerrenoStagionaleManager tramite scenario.stagioni.fasiTerreno",
-        "malusGuadagnoPercentuale": {
-          "archetipi": [
-            "contadino",
-            "contadina",
-            "mercante"
-          ],
-          "percentuale": 20
-        },
-        "speseStraordinarie": {
-          "importo": 2,
-          "nota": "Costo riscaldamento giornaliero per tutti"
-        }
-      },
+      "effetti": {},
       "mostraBando": true,
       "bandoId": null,
       "ripetibile": false,
@@ -1258,11 +914,7 @@
       "messaggio": "Le nevi si sciolgono, i fiori tornano sulle colline. Nuovi mercati si aprono, i viaggiatori riprendono le loro rotte.",
       "luoghiInteressati": [],
       "luoghiInteressatiTutti": true,
-      "effetti": {
-        "cambioStendardo": null,
-        "cambioTerreno": null,
-        "_nota_cambioTerreno": "Gestito da TerrenoStagionaleManager tramite scenario.stagioni.fasiTerreno"
-      },
+      "effetti": {},
       "mostraBando": true,
       "bandoId": null,
       "ripetibile": false,
@@ -1276,26 +928,11 @@
       "dataTriggerFine": "1433-06-27",
       "titolo": "Fiera di San Giovanni a Chivasso",
       "messaggio": "Si apre la grande fiera di San Giovanni. Mercanti da ogni borgo del Monferrato convergono a Chivasso, ancora capitale del Marchesato. I prezzi salgono, le opportunità abbondano.",
-      "luoghiInteressati": [
-        "chivasso"
-      ],
-      "luoghiInteressatiTutti": false,
-      "effetti": {
-        "bonusGuadagnoPercentuale": {
-          "archetipi": [
-            "mercante",
-            "artigiano",
-            "tessitrice",
-            "ostessa"
-          ],
-          "percentuale": 50,
-          "durataGiorni": 4,
-          "note": "Guadagno aumentato del 50% per i giorni della fiera"
-        },
-        "sbloccoAzione": "compra_merce_fiera"
-      },
+      "luoghiInteressati": [],
+      "luoghiInteressatiTutti": true,
+      "effetti": {},
       "mostraBando": true,
-      "bandoId": "fiera_san_giovanni_chivasso_bando",
+      "bandoId": null,
       "ripetibile": true
     }
   ]

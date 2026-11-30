@@ -4,7 +4,7 @@
     "repoJson": "gioco",
     "note": "Scenario principale - Monferrato 1434"
   },
-  "updatedAt": "2026-11-09T12:00:00Z",
+  "updatedAt": "2026-11-12T12:00:00Z",
   "minAppVersion": 1,
 
   "scenario": {
@@ -47,7 +47,7 @@
       "coloreStendardo": "#228B22",
       "textureStendardo": "Stendardo_Visconti",
       "descrizione": "Duchi di Milano. Controllano il Po a Sud e le vie verso Genova",
-      "luoghiControllatI": [
+      "luoghiControllati": [
 	    "acqui", "bassignana", "castello_di_annone", "valenza"
 	  ]
     },
@@ -57,7 +57,7 @@
       "coloreStendardo": "#CC0000",
       "textureStendardo": "Stendardo_Savoia",
       "descrizione": "Duchi di Savoia. Pressione sui confini occidentali del Monferrato",
-      "luoghiControllatI": ["trino"]
+      "luoghiControllati": ["trino"]
     }
   ],
 

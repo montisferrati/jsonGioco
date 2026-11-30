@@ -2,26 +2,23 @@
   "_metaDatiJson": {
     "nomeJson": "archetipi",
     "repoJson": "gioco",
-    "note": "Archetipi personaggio - Monferrato 1434"
+    "note": "Archetipi personaggio (1434) e archetipi dedicati allo scenario 1431 (bartolo, lena)"
   },
-  "updatedAt": "2026-09-12T12:00:00Z",
+  "updatedAt": "2026-11-30T12:00:00Z",
   "minAppVersion": 1,
-
   "differenzaSesso": {
     "uomo": {
       "bonusSoldiIniziali": 0,
-      "archetipiDisponibili": ["mastro_muratore", "mercante", "barcarolo", "soldato", "notaro", "nobile_decaduto"],
+      "archetipiDisponibili": ["barcarolo", "muratore", "mercante", "nobile", "notaro", "soldato", "bartolo"],
       "nota": "Accesso completo a tutti gli archetipi"
     },
     "donna": {
       "bonusSoldiIniziali": 0,
-      "archetipiDisponibili": ["tessitrice", "ostessa", "levatrice", "guaritrice", "villica", "nobildonna_decaduta"],
+      "archetipiDisponibili": ["filatrice", "guaritrice", "levatrice", "nobildonna", "ostessa", "villica", "lena"],
       "nota": "Mestieri specifici con bonus particolari"
     }
   },
-
   "archetipi": [
-	
 	{
       "id": "barcarolo",
       "sesso": "uomo",
@@ -75,9 +72,8 @@
       ],
       "immagineId": "archetipo_barcarolo"
     },
-	
     {
-      "id": "mastro_muratore",
+      "id": "muratore",
       "sesso": "uomo",
       "nome": "Mastro Muratore",
       "descrizione": "Capomastro esperto nel lavorare il cotto e la pietra. \nI cantieri di mura e castelli cercano braccia abili. \nChi sa alzare una torre guadagna pane e rispetto.",
@@ -122,13 +118,13 @@
         "ispeziona_mura",
         "contratta_con_podesta"
       ],
-      "immagineId": "archetipo_mastro"
+      "immagineId": "archetipo_muratore"
     },
-
     {
       "id": "mercante",
       "sesso": "uomo",
       "nome": "Mercante di Panni",
+      "_notaTemporanea": "Nello scenario 1431 la capitale è Chivasso ma nello scenario 1434 invece è Casale. Da risolvere",
       "descrizione": "Traffica in panni di lana, fustagni e sete tra le fiere del Po. \nCasale diventa capitale: la corte cerca stoffe pregiate. \nChivasso ha il porto ma dazi nuovi. \nChi sa dove comprare guadagna, chi sbaglia strada perde tutto.",
       "caratteristiche": {
         "astuzia": 9,
@@ -177,9 +173,8 @@
       ],
       "immagineId": "archetipo_mercante"
     },
-    
 	{
-      "id": "nobile_decaduto",
+      "id": "nobile",
       "sesso": "uomo",
       "nome": "Nobile Paleologo",
       "descrizione": "Sangue dei Paleologi nelle vene, ma le casse sono vuote. \nLa casa di famiglia cade a pezzi, i creditori bussano. \nIl nome conta ancora a corte, ma senza fiorini è solo un pezzente con uno stemma. \nO risolleva la casata, o finisce in miseria.",
@@ -234,7 +229,6 @@
       ],
       "immagineId": "archetipo_nobile"
     },
-	
 	{
       "id": "notaro",
       "sesso": "uomo",
@@ -289,7 +283,6 @@
       ],
       "immagineId": "archetipo_notaro"
     },
-
     {
       "id": "soldato",
       "sesso": "uomo",
@@ -312,8 +305,8 @@
         "noteGuadagno": "Pace: 8-10 soldi/giorno di paga. Guerra/Scorta: 15-30 soldi. Sacco: 50-200 soldi una tantum, rischio impiccagione 20%. Ferita grave: -5 giorni lavoro + 20 soldi cerusico"
       },
       "abitazioneIniziale": {
-        "tipo": "caserma",
-        "descrizione": "Pagliericcio nella caserma del castello. \nVitto incluso quando il signore paga"
+        "tipo": "alloggio",
+        "descrizione": "Pagliericcio nell'alloggio del Castello, \ndella Rocca o del presidio del Signore. \nVitto incluso quando il signore paga"
       },
       "vantaggi": [
         "Paga fissa dal signore, in tempo di pace",
@@ -344,63 +337,113 @@
       ],
       "immagineId": "archetipo_soldato"
     },
-
+	{
+      "id": "bartolo",
+      "sesso": "uomo",
+      "soloScenario": "scenario_1431",
+      "nome": "Balestriere di Chivasso",
+      "descrizione": "Originario di Vercelli, arruolato come fante provvisionato al servizio dei Paleologi. \nRiservato e leale, difende le mura di Chivasso con la sua balestra a crocco. \nSposato da pochi giorni con Lena, vive della paga della guarnigione in una piccola casa in affitto.",
+      "caratteristiche": {
+        "astuzia": 5,
+        "forza": 7,
+        "carisma": 4,
+        "devozione": 6,
+        "conoscenza": 3
+      },
+      "economia": {
+        "soldiIniziali": 150,
+        "fioriniIniziali": 0,
+        "guadagnoGiornoMin": 7,
+        "guadagnoGiornoMax": 12,
+        "speseGiorno": 4,
+        "variabileRischio": true,
+        "noteGuadagno": "Paga regolare da fante provvisionato della guarnigione di Chivasso. In tempo di guerra o di assedio la paga cresce, ma cresce anche il rischio."
+      },
+      "abitazioneIniziale": {
+        "tipo": "affitto",
+        "descrizione": "Piccola casa in affitto a Chivasso: due stanze, una per dormire e una per il telaio di Lena, e una cucina con camino e forno"
+      },
+      "vantaggi": [
+        "Paga regolare dal capitaneo della guarnigione, anche nei mesi magri",
+        "Balestra a crocco: bonus durante gli eventi di guerra e di assedio",
+        "Conosce le mura, le porte e le ronde di Chivasso"
+      ],
+      "svantaggi": [
+        "Straniero a Chivasso: nessuna rete di conoscenze, la fiducia del borgo va guadagnata",
+        "Rischio di ferita negli scontri di frontiera",
+        "Legato alla guarnigione: per lasciare la città serve la licenza del capitaneo"
+      ],
+      "fazione_affinita": ["paleologo"],
+      "fazione_ostile": ["visconti"],
+      "luoghi_spawn_ok": ["chivasso"],
+      "luoghi_bonus": ["chivasso"],
+      "luoghi_malus": [],
+      "luoghi_vietati": [],
+      "azioni_sbloccate": [
+        "monta_di_guardia",
+        "pattuglia_mura",
+        "scorta_carovana"
+      ],
+      "_notaImmagine": "Provvisorio: riusa l'immagine di 'soldato' finche' non esiste archetipo_bartolo nel bundle remote_archetipi",
+      "immagineId": "archetipo_bartolo"
+    },
     {
       "id": "filatrice",
       "sesso": "donna",
-      "nome": "Filatrice e tessitrice",
-      "descrizione": "Al telaio dall’alba al vespro. \nProduce fustagni, tele e panni grossi per il popolo. \nArte povera ma onesta, tramandata di madre in figlia. \nCasale vuole sete per la corte, ma il borgo veste fustagno. \nChi sa tessere non muore di fame, ma ricca non diventa mai.",
+      "nome": "Filatrice di Lana",
+      "descrizione": "Giovane al fuso, fila dall’alba al tramonto per i mercanti e le tessitrici. \nDita callose, schiena curva, paga da fame. \nSenza filatrici non ci sono panni, ma nessuno ringrazia. \nSe rompi il filo, il padrone ti frusta. \nSe fili bene, forse mangi.",
       "caratteristiche": {
-        "astuzia": 7,
-        "forza": 4,
-        "carisma": 4,
-        "devozione": 8,
-        "conoscenza": 5
+        "astuzia": 5,
+        "forza": 3,
+        "carisma": 3,
+        "devozione": 7,
+        "conoscenza": 3
       },
       "economia": {
         "soldiIniziali": 20,
         "fioriniIniziali": 0,
-        "guadagnoGiornoMin": 3,
-        "guadagnoGiornoMax": 18,
-        "speseGiorno": 3,
+        "guadagnoGiornoMin": 1,
+        "guadagnoGiornoMax": 6,
+        "speseGiorno": 2,
         "variabileRischio": false,
-        "noteGuadagno": "Base: 3-5 soldi/giorno da panni grezzi. Commessa per dote/nobile: 12-18 soldi. Fiera: +50% se vendi direttamente. Guerra: -70% nessuno compra stoffe. Senza lana/giorno fermo: 0 soldi"
+        "noteGuadagno": "Base: 1-2 soldi/giorno da padrone. Cottimo: 3-6 soldi se fili 1 libbra/giorno. Fiera: +100% richiesta di filatura. Guerra: -50% nessuno compra. Se malata: 0 soldi"
       },
       "abitazioneIniziale": {
-        "tipo": "affitto",
-        "descrizione": "Stanza con telaio verticale. Puzza di lana bagnata. \nAlloggio al piano superiore"
+        "tipo": "uso",
+        "descrizione": "Angolo di paglia nella casa del padrone o del padre. Dorme accanto al fuso e alla rocca",
+        "costoAffittoGiorno": 0
       },
       "vantaggi": [
-        "Azione 'Tessi Panno': 1 giorno lavoro = 1 pezza da vendere a 4-6 soldi",
-        "Azione 'Commessa su Misura': 3 giorni lavoro = 15-20 soldi da nobile o mercante",
-        "Bonus +30% reputazione presso donne del borgo e 'Levatrice', 'Guaritrice'",
-        "In casa propria: -1 soldo al giorno di spese perché non paga l'affitto del telaio",
-        "Può riparare vestiti: 2 soldi al giorno extra con azione 'Rammenda'"
+        "Azione 'Fila Lana': 1 giorno lavoro = 1 matassa da vendere a 1-2 soldi",
+        "Azione 'Cottimo': 1 giorno lavoro intenso = 2 matasse = 4-6 soldi, rischio -1 forza temporanea",
+        "Bonus +50% guadagno se lavora per un personaggio virtuale ('Mercante' o 'Tessitrice')",
+        "Spese minime: non paga affitto, mangia alla tavola del padrone o del padre",
+        "Può imparare 'tessitrice': dopo 60 giorni di lavoro sblocca avanzamento archetipo"
       ],
       "svantaggi": [
-        "Immobile: malus -80% guadagno se lascia il luogo con il telaio",
-        "Senza materie prime acquistate non si lavora = zero soldi di guadagno",
-        "Malattia polmoni: 2% al mese di 'mal della lana', salta 7 giorni + cerusico 5 soldi",
-        "Fisco: tassa sul telaio 10 soldi ogni 60 giorni dal Podestà",
-        "Non può sposare 'nobile': blocco sociale, solo 'Villico', 'Artigiano', 'Barcarolo'",
-        "In luoghi di fazione ostile: rischio telaio confiscato 10% se accusata di spionaggio"
+        "Povertà estrema: guadagno basso, sempre al limite della sopravvivenza",
+        "Dipendente totale: se il padrone muore lei fallisce, guadagno zero finché non trova altro",
+        "Malattia lavoro: 3% al mese 'mal del fuso' = artrite, salta 10 giorni + cerusico 3 soldi",
+        "Non può possedere telaio: blocco sociale, solo 'fila' non 'tesse'",
+        "Rischio abuso: 5% al mese evento 'padrone violento', -1 forza permanente o fuga",
+        "Non può sposare sopra il suo rango: solo 'Villico', 'Barcarolo'",
+        "In tempo di peste: è la prima a morire, 30% di mortalità contro il 10% di altri archetipi"
       ],
-      "fazione_affinita": ["paleologo", "neutro"],
+      "fazione_affinita": ["neutro"],
       "fazione_ostile": [],
-      "luoghi_spawn_ok": ["casale", "moncalvo", "acqui", "trino", "valenza", "pontestura"],
-      "luoghi_bonus": ["casale", "moncalvo"],
-      "luoghi_malus": ["chivasso"],
+      "luoghi_spawn_ok": ["casale", "moncalvo", "acqui", "trino", "valenza", "pontestura", "borgo_san_martino", "chivasso"],
+      "luoghi_bonus": [],
+      "luoghi_malus": [],
       "azioni_sbloccate": [
-        "tessi_panno",
-        "commessa_su_misura",
-        "vendi_al_mercato",
-        "compra_lana",
-        "rammenda_vestiti",
-        "insegna_a_figlia"
+        "fila_lana",
+        "cottimo",
+        "vendi_matassa",
+        "chiedi_elemosina",
+        "cerca_padrone",
+        "fuggi"
       ],
-      "immagineId": "archetipo_tessitrice"
+      "immagineId": "archetipo_filatrice"
     },
-
     {
       "id": "guaritrice",
       "sesso": "donna",
@@ -458,7 +501,6 @@
       ],
       "immagineId": "archetipo_guaritrice"
     },
-    
     {
       "id": "levatrice",
       "sesso": "donna",
@@ -515,9 +557,8 @@
       ],
       "immagineId": "archetipo_levatrice"
     },
-	
 	{
-      "id": "nobildonna_decaduta",
+      "id": "nobildonna",
       "sesso": "donna",
       "nome": "Nobildonna Paleologa",
       "descrizione": "Nata in una casa antica, cresciuta tra stemmi, devozione e intrighi di corte. \nLa sua famiglia conserva il nome, ma non più la ricchezza di un tempo. \nSa che il proprio valore non sta soltanto nei beni che possiede, ma nelle alleanze che può costruire. \nUn matrimonio ben scelto, una dote amministrata con astuzia o il favore di una potente famiglia possono risollevare la casata. \nMa un passo falso può compromettere il suo onore e quello della sua famiglia.",
@@ -594,9 +635,8 @@
         "partecipa_a_corte",
         "consiglia_famiglia"
       ],
-      "immagineId": "archetipo_nobile_donna"
+      "immagineId": "archetipo_nobildonna"
     },
-
     {
       "id": "ostessa",
       "sesso": "donna",
@@ -652,7 +692,6 @@
       ],
       "immagineId": "archetipo_ostessa"
     },
-
     {
       "id": "villica",
       "sesso": "donna",
@@ -711,7 +750,56 @@
         "chiedi_carita"
       ],
       "immagineId": "archetipo_villica"
+    },
+    {
+      "id": "lena",
+      "sesso": "donna",
+      "soloScenario": "scenario_1431",
+      "nome": "Filatrice e tessitrice di Chivasso",
+      "descrizione": "Originaria di Santhià, di un ramo decaduto della famiglia Natta del Monferrato. \nDeterminata e pratica, vende gomitoli e panni al mercato di Chivasso ogni mercoledì. \nSposata da pochi giorni con Bartolo, ha portato con sè il telaio portatile e l'abilità nella tessitura.",
+      "caratteristiche": {
+        "astuzia": 7,
+        "forza": 3,
+        "carisma": 5,
+        "devozione": 6,
+        "conoscenza": 5
+      },
+      "economia": {
+        "soldiIniziali": 20,
+        "fioriniIniziali": 0,
+        "guadagnoGiornoMin": 2,
+        "guadagnoGiornoMax": 8,
+        "speseGiorno": 2,
+        "variabileRischio": false,
+        "noteGuadagno": "Filatura e tessitura per le vicine, gomitoli e panni venduti al mercato del mercoledì. Guerra: -50% clienti. Se malata: 0 soldi."
+      },
+      "abitazioneIniziale": {
+        "tipo": "affitto",
+        "descrizione": "Piccola casa in affitto a Chivasso: due stanze, una per dormire e una per il telaio, e una cucina con camino e forno"
+      },
+      "vantaggi": [
+        "Possiede un telaio portatile: può tessere, non solo filare",
+        "Vende gomitoli e panni al mercato di Chivasso",
+        "Sa leggere e far di conto: la sua famiglia fu nobile"
+      ],
+      "svantaggi": [
+        "Straniera a Chivasso: nessuno la conosce ancora",
+        "Povera: i soldi iniziali bastano per pochi giorni",
+        "In tempo di guerra i clienti scarseggiano"
+      ],
+      "fazione_affinita": ["paleologo"],
+      "fazione_ostile": [],
+      "luoghi_spawn_ok": ["chivasso"],
+      "luoghi_bonus": ["chivasso"],
+      "luoghi_malus": [],
+      "luoghi_vietati": [],
+      "azioni_sbloccate": [
+        "fila_lana",
+        "tessi_panno",
+        "vendi_al_mercato"
+      ],
+      "_notaImmagine": "Provvisorio: riusa l'immagine di 'filatrice' finche' non esiste archetipo_lena nel bundle remote_archetipi",
+      "immagineId": "archetipo_lena"
     }
-
   ]
 }

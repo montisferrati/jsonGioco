@@ -4,18 +4,20 @@
     "repoJson": "gioco",
     "note": "Mestieri, guadagni e spese per luogo - Monferrato 1434"
   },
-  "updatedAt": "2026-09-12T12:00:00Z",
+  "updatedAt": "2026-11-30T12:00:00Z",
   "minAppVersion": 1,
   "percentualeRimborsoDebito": 20,
 
   "modificatoriLuogo": {
     "casale": {
-      "note": "Capitale del Marchesato, mercato vivace, spese più alte",
+	  "_notaTemporanea": "Nello scenario 1431 la capitale è Chivasso ma nello scenario 1434 invece è Casale. Da risolvere",
+      "note": "(Capitale del Marchesato, mercato vivace, spese più alte) da decidere perchè usato per entrambi gli scenari",
       "bonusGuadagnoPercentuale": 20,
       "malusSpesaPercentuale": 15
     },
     "chivasso": {
-      "note": "Ex capitale, ancora importante ma in declino",
+      "_notaTemporanea": "Nello scenario 1431 la capitale è Chivasso ma nello scenario 1434 invece è Casale. Da risolvere",
+      "note": "(Ex capitale, ancora importante ma in declino) da decidere perchè usato per entrambi gli scenari",
       "bonusGuadagnoPercentuale": 10,
       "malusSpesaPercentuale": 5
     },
@@ -59,7 +61,7 @@
       "costoAcquisto": 0,
       "costoAffittoGiorno": 1,
       "costoManutenzioneGiorno": 0,
-      "archetipiConsentiti": ["mastro_muratore"],
+      "archetipiConsentiti": ["muratore"],
       "livelloComfort": 2,
       "immagineStadi": {
         "cantiere": null,
@@ -79,7 +81,7 @@
       "immagineStadi": {
         "cantiere": null,
         "meta": null,
-        "completa": "fondaco_completo"
+        "completa": "fondaco"
       }
     },
     {
@@ -94,7 +96,7 @@
       "immagineStadi": {
         "cantiere": null,
         "meta": null,
-        "completa": "fondaco_mare_completo"
+        "completa": "fondaco_po"
       }
     },
     {
@@ -105,8 +107,8 @@
       "costoAffittoGiorno": 0,
       "costoManutenzioneGiorno": 4,
       "archetipiConsentiti": [
-        "nobile_decaduto",
-        "nobile_donna_decaduta"
+        "nobile",
+        "nobildonna"
       ],
       "livelloComfort": 6,
       "immagineStadi": {
@@ -118,7 +120,7 @@
     {
       "id": "bottega_notaro",
       "nome": "Studio in affitto",
-      "descrizione": "Studio Notarile in affitto con una stanza \nin più ad uso abitativo",
+      "descrizione": "Studio notarile in affitto con una stanza \nin più ad uso abitativo",
       "costoAcquisto": 0,
       "costoAffittoGiorno": 2,
       "costoManutenzioneGiorno": 0,
@@ -131,9 +133,9 @@
       }
     },
     {
-      "id": "caserma",
-      "nome": "Caserma",
-      "descrizione": "Pagliericcio nella caserma del castello \no del presidio del signore",
+      "id": "alloggio_rocca",
+      "nome": "Alloggio condiviso",
+      "descrizione": "Pagliericcio nell'alloggio del Castello, \ndella Rocca o del presidio del Signore",
       "costoAcquisto": 0,
       "costoAffittoGiorno": 0,
       "costoManutenzioneGiorno": 0,
@@ -142,7 +144,7 @@
       "immagineStadi": {
         "cantiere": null,
         "meta": null,
-        "completa": "caserma_completa"
+        "completa": "alloggio_rocca"
       }
     },
     {
@@ -152,7 +154,10 @@
       "costoAcquisto": 0,
       "costoAffittoGiorno": 3,
       "costoManutenzioneGiorno": 0,
-      "archetipiConsentiti": ["filatrice"],
+      "archetipiConsentiti": [
+	    "lena",
+		"bartolo"
+	  ],
       "livelloComfort": 3,
       "immagineStadi": {
         "cantiere": null,
@@ -161,18 +166,18 @@
       }
     },
     {
-      "id": "bottega_tes_affitto",
+      "id": "bottega_tessitrice",
       "nome": "Bottega in affitto",
       "descrizione": "Bottega in affitto con stanza \nal piano superiore ad uso abitativo",
       "costoAcquisto": 0,
       "costoAffittoGiorno": 2,
       "costoManutenzioneGiorno": 0,
-      "archetipiConsentiti": ["filatrice"],
+      "archetipiConsentiti": ["tessitrice"],
       "livelloComfort": 3,
       "immagineStadi": {
         "cantiere": null,
         "meta": null,
-        "completa": "bottega_tes_completa"
+        "completa": "bottega_tessitrice"
       }
     },
     {
@@ -182,7 +187,11 @@
       "costoAcquisto": 0,
       "costoAffittoGiorno": 0,
       "costoManutenzioneGiorno": 1,
-      "archetipiConsentiti": ["guaritrice"],
+      "archetipiConsentiti": [
+	    "guaritrice",
+		"contadino",
+		"contadina"
+	  ],
       "livelloComfort": 1,
       "immagineStadi": {
         "cantiere": null,
@@ -218,7 +227,7 @@
       "immagineStadi": {
         "cantiere": null,
         "meta": null,
-        "completa": "locanda_completa"
+        "completa": "locanda"
       }
     },
 	{
@@ -248,7 +257,7 @@
       "immagineStadi": {
         "cantiere": null,
         "meta": null,
-        "completa": "stanza_affitto_completa"
+        "completa": "stanza_affitto"
       }
     },
     {
@@ -293,7 +302,7 @@
       "immagineStadi": {
         "cantiere": null,
         "meta": null,
-        "completa": "casa_completa"
+        "completa": "casa_ereditata"
       }
     },
     {
@@ -308,7 +317,7 @@
       "immagineStadi": {
         "cantiere": null,
         "meta": null,
-        "completa": "carrozza_completa"
+        "completa": "carrozza"
       }
     },
     {
@@ -319,8 +328,8 @@
       "costoAffittoGiorno": 0,
       "costoManutenzioneGiorno": 5,
       "archetipiConsentiti": [
-        "nobile_decaduto",
-        "nobildonna_decaduta"
+        "nobile",
+        "nobildonna"
       ],
       "livelloComfort": 5,
       "immagineStadi": {
@@ -347,13 +356,13 @@
       "avanzaGiorni": 1,
       "archetipiConsentiti": [
         "mercante",
-        "nobile_decaduto",
-        "nobildonna_decaduta",
+        "nobildonna",
         "tessitrice",
         "ostessa",
         "filatrice",
         "guaritrice",
-        "villica"
+        "villica",
+		"lena"
       ],
       "effetto": "mercato"
     },
@@ -390,8 +399,8 @@
       "descrizione": "Il banchiere ti offre la possibilità di riscattare la tua casa prima che vada all'asta.",
       "avanzaGiorni": 0,
       "archetipiConsentiti": [
-        "nobile_decaduto",
-        "nobildonna_decaduta"
+        "nobile",
+        "nobildonna"
       ],
       "effetto": "riscatto_casa",
       "condizione": "casa_confiscata"
@@ -412,7 +421,8 @@
       "avanzaGiorni": 30,
       "messaggioConferma": "Sposarsi richiede 30 giorni di corteggiamento e trattative. Durante questo tempo sarai impegnato nelle relazioni sociali e non potrai svolgere altre attività.",
       "archetipiConsentiti": [
-        "nobile_decaduto"
+        "nobile",
+        "nobildonna"
       ],
       "effetto": "matrimonio",
       "condizione": "non_sposato",
@@ -427,8 +437,8 @@
       "avanzaGiorni": 15,
       "messaggioConferma": "L'incarico diplomatico richiede 15 giorni di viaggio e trattative per conto del Marchese. Sarai lontano dal tuo borgo e impegnato nella missione.",
       "archetipiConsentiti": [
-        "nobile_decaduto",
-        "nobildonna_decaduta"
+        "nobile",
+        "nobildonna"
       ],
       "effetto": "incarico",
       "condizione": "giorni_attesa",
@@ -444,7 +454,7 @@
       "avanzaGiorni": 7,
       "messaggioConferma": "Offrire protezione al mercante richiede 7 giorni di accompagnamento lungo le strade del Monferrato. Sarai lontano da casa per tutto il periodo.",
       "archetipiConsentiti": [
-        "nobile_decaduto"
+        "nobile"
       ],
       "effetto": "protezione",
       "condizione": "giorni_attesa",
@@ -459,8 +469,8 @@
       "descrizione": "Vendi gioielli, arredi o cimeli di famiglia. Una perdita per l'orgoglio, un guadagno per il portafoglio.",
       "avanzaGiorni": 1,
       "archetipiConsentiti": [
-        "nobile_decaduto",
-        "nobildonna_decaduta"
+        "nobile",
+        "nobildonna"
       ],
       "effetto": "vendita_beni",
       "condizione": "giorni_attesa",
@@ -475,7 +485,7 @@
       "descrizione": "Dedica la giornata alla gestione delle terre, degli affitti e dei diritti della casata. Una buona amministrazione aumenta le entrate, ma i villici potrebbero opporsi alla riscossione.",
       "avanzaGiorni": 1,
       "archetipiConsentiti": [
-        "nobildonna_decaduta"
+        "nobildonna"
       ],
       "effetto": "riscossione_rendite",
       "guadagnoMin": 8,
@@ -489,7 +499,7 @@
       "avanzaGiorni": 30,
       "messaggioConferma": "Le trattative matrimoniali richiederanno 30 giorni. Durante questo periodo sarai impegnata in visite, incontri e negoziazioni tra le famiglie.",
       "archetipiConsentiti": [
-        "nobildonna_decaduta"
+        "nobildonna"
       ],
       "effetto": "matrimonio_nobiliare",
       "condizione": "non_sposata",
@@ -503,7 +513,7 @@
       "descrizione": "Amministra denaro, terre, gioielli e altri beni appartenenti alla dote familiare. Una gestione accorta può proteggere il patrimonio della casata.",
       "avanzaGiorni": 1,
       "archetipiConsentiti": [
-        "nobildonna_decaduta"
+        "nobildonna"
       ],
       "effetto": "gestione_dote",
       "condizione": "possiede_dote",
@@ -518,7 +528,7 @@
       "avanzaGiorni": 3,
       "messaggioConferma": "Dovrai dedicare diversi giorni a visite e colloqui presso la famiglia nobiliare.",
       "archetipiConsentiti": [
-        "nobildonna_decaduta"
+        "nobildonna"
       ],
       "effetto": "intercessione_nobiliare",
       "condizione": "relazione_nobile",
@@ -530,7 +540,7 @@
       "descrizione": "Offri sostegno a una chiesa, una confraternita o un monastero. Il gesto aumenta il prestigio della casata e rafforza i rapporti con gli ambienti religiosi.",
       "avanzaGiorni": 1,
       "archetipiConsentiti": [
-        "nobildonna_decaduta"
+        "nobildonna"
       ],
       "effetto": "patronato_religioso",
       "costoMin": 10,
@@ -542,7 +552,7 @@
       "descrizione": "Invita famiglie nobili, funzionari e persone influenti nella tua casa. Un banchetto ben riuscito rafforza le relazioni, ma è costoso.",
       "avanzaGiorni": 1,
       "archetipiConsentiti": [
-        "nobildonna_decaduta"
+        "nobildonna"
       ],
       "effetto": "banchetto_nobiliare",
       "costoMin": 20,
@@ -557,7 +567,8 @@
       "descrizione": "Invia una lettera a una famiglia influente, a un funzionario o alla corte. Le parole possono aprire porte che il denaro non riesce ad aprire.",
       "avanzaGiorni": 1,
       "archetipiConsentiti": [
-        "nobildonna_decaduta"
+        "nobile",
+        "nobildonna"
       ],
       "effetto": "lettera_nobiliare",
       "requisitoReputazione": 10
@@ -569,7 +580,7 @@
       "avanzaGiorni": 7,
       "messaggioConferma": "Le trattative richiederanno 7 giorni di incontri, lettere e negoziazioni.",
       "archetipiConsentiti": [
-        "nobildonna_decaduta"
+        "nobildonna"
       ],
       "effetto": "alleanza_familiare",
       "condizione": "famiglia_alleata_disponibile",
@@ -581,7 +592,7 @@
       "descrizione": "Trascorri del tempo presso un monastero sotto la protezione o il patrocinio della famiglia. Puoi ottenere informazioni, contatti e prestigio religioso.",
       "avanzaGiorni": 2,
       "archetipiConsentiti": [
-        "nobildonna_decaduta"
+        "nobildonna"
       ],
       "effetto": "visita_monastero",
       "requisitoDevozione": 6
@@ -592,7 +603,7 @@
       "descrizione": "Dedica la giornata all'amministrazione della casa, dei servi e delle provviste. Una casa ben amministrata riduce gli sprechi e mantiene alto il prestigio della famiglia.",
       "avanzaGiorni": 1,
       "archetipiConsentiti": [
-        "nobildonna_decaduta"
+        "nobildonna"
       ],
       "effetto": "gestione_casa",
       "requisitoAbitazione": "casa_nobiliare"
